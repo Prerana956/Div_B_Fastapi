@@ -12,5 +12,5 @@ def home():
 @app.post("/")
 def demo(data:input_forma):
     return{
-        "ressult":data.a+data.b
+        "result":data.a+data.b
     }
